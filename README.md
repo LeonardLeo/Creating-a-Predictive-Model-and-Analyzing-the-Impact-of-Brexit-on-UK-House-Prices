@@ -47,7 +47,10 @@ python -m pytest -q tests
 python housing_audit.py
 python housing_model.py
 python housing_extended.py
+python housing_report.py
 ```
+
+The self-contained report in `results/housing-report.html` presents the source audit and initial chronological model results. Its monthly chart has selectable measures and the underlying table can be filtered by calendar year. The report is separate from the extended model experiment.
 
 Aggregate results are written to `results/`. The original archive is read directly without extracting address-level data. No individual predictions or addresses are exported.
 
