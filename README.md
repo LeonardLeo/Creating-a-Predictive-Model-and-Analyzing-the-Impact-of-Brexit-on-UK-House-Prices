@@ -1,8 +1,8 @@
 # House Prices and Brexit
 
-I originally looked at average house prices before the Brexit referendum, during the negotiations and after the UK left the EU. I also compared several regression models to see how accurately I could estimate the price of a property.
+I looked at average house prices before the Brexit referendum, during the negotiations and after the UK left the EU. I also compared several regression models to see how accurately I could estimate the price of a property.
 
-Returning to the project, I wanted to understand why the averages changed so much in certain periods and whether models trained on earlier transactions would work on later sales.
+I wanted to understand why the averages changed so much in certain periods and whether models trained on earlier transactions would work on later sales.
 
 ## House prices from 2010 to 2023
 
@@ -37,7 +37,7 @@ The resulting index reached 154.5 in 2022 relative to the reference value of 100
 
 ![Comparison of prediction errors and their concentration by transaction group](docs/screenshots/errors_1440.jpg)
 
-The original regression experiment used a random train/test split. I changed the evaluation to a chronological one, training the models on transactions from 2010 to 2020, using 2021 for validation and keeping the remaining records for testing.
+To see how the models performed on later sales, I trained them on transactions from 2010 to 2020, used 2021 for validation and kept the remaining records for testing.
 
 | Model | Test MAE | Median absolute error | R² |
 | --- | ---: | ---: | ---: |
@@ -94,6 +94,6 @@ python housing_extended.py
 python housing_report.py
 ```
 
-Open `results/housing-report.html` in a browser. The report works offline and contains only aggregate data. The original Python scripts, notebook and figures are retained in the [Python File](Python%20File) folder.
+Open `results/housing-report.html` in a browser. The report works offline and contains only aggregate data. The [Python File](Python%20File) folder contains the regression notebook, analysis scripts and supporting figures.
 
-All 16 automated tests and 12 browser view checks passed in the [validation run](https://github.com/LeonardLeo/Creating-a-Predictive-Model-and-Analyzing-the-Impact-of-Brexit-on-UK-House-Prices/actions/runs/47922167665). The eight screenshots above were captured during that run.
+All 16 automated tests and 12 browser view checks passed in the [validation run](https://github.com/LeonardLeo/UK-House-Prices-and-Brexit-Analysis/actions/runs/47922167665). The eight screenshots above were captured during that run.
